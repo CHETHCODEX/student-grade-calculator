@@ -1,0 +1,10 @@
+Input: 95 → Grade A
+Input: 85 → Grade B
+Input: 75 → Grade C
+Input: 65 → Grade D
+Input: 50 → Grade F
+
+Edge Cases:
+Input: -5 → Invalid
+Input: 105 → Invalid
+Input: "abc" → Invalid
